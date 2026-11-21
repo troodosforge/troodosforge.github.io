@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Troopbound: Hold the Line, published by Troodos Forge.">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://troodosforge.github.io/hold-the-line/privacy-policy/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <title>Privacy Policy | Troopbound: Hold the Line | Troodos Forge</title>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="/">TROODOS FORGE</a>
+        <div class="links">
+          <a href="/hold-the-line/">Hold the Line</a>
+          <a href="/hold-the-line/privacy-policy/" aria-current="page">Privacy policy</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="eyebrow">Troopbound: Hold the Line</p>
+    <h1>Privacy policy</h1>
+    <p class="lead">How Troopbound: Hold the Line handles local gameplay data, advertising, consent and support correspondence.</p>
+    <p class="muted"><strong>Last updated:</strong> 21 November 2026</p>
+
+    <h2>1. Publisher and contact</h2>
+    <p>Troopbound: Hold the Line (“Hold the Line” or “the game”) is published by an individual developer based in Cyprus under the publishing name Troodos Forge. The developer operating under that name is responsible for personal data handled directly for the game, such as support and privacy correspondence.</p>
+    <p>For privacy inquiries and requests, email <a href="mailto:troodosforge@gmail.com">troodosforge@gmail.com</a>.</p>
+    <p>This policy covers Hold the Line only. Troopbound: Squad Shooter has its own <a href="/troopbound/privacy-policy/">privacy policy</a>.</p>
+
+    <h2>2. Versions covered</h2>
+    <ul>
+      <li><strong>Android versions 0.9.0 and 0.9.1</strong> (the versions distributed through Google Play at the date above): contain no advertising or analytics software, make no network connections and request no Android permissions.</li>
+      <li><strong>Android advertising-enabled test build</strong> (in development, not yet distributed through Google Play at the date above): contains the Google Mobile Ads SDK and the Google User Messaging Platform (UMP) SDK, configured to request Google test ads only. Section 4 describes it.</li>
+      <li><strong>Windows builds</strong>: contain no advertising SDK and make no network connections.</li>
+    </ul>
+    <p>This policy will be updated, with a new date, before a version that requests live (non-test) advertisements is distributed.</p>
+
+    <h2>3. Information stored on your device</h2>
+    <p>Hold the Line does not require you to create an account or sign in. The game stores its data locally on your device, in the app’s private storage:</p>
+    <ul>
+      <li>settings (sound and music volume and switches, graphics quality);</li>
+      <li>your battle record (best score, number of runs, the last ten battle results);</li>
+      <li>your commander career (rank, experience, ribbons, battle totals, unlocked deployments);</li>
+      <li>in the advertising-enabled build only, a supply crate record (which battles’ optional rewarded crates were opened and what they contained), so that each crate is delivered exactly once.</li>
+    </ul>
+    <p>A battle in progress is not saved. Troodos Forge does not operate a server that receives these saves, and they are not uploaded to Troodos Forge as part of normal gameplay. The Android app disables Android app-data backup, so these files are not included in Android cloud backups.</p>
+
+    <h2>4. Advertising and Google SDKs</h2>
+    <p><strong>Versions 0.9.0 and 0.9.1 show no advertisements and include no advertising SDK.</strong> The rest of this section applies only to the Android advertising-enabled test build.</p>
+    <p>The advertising-enabled test build includes Google Mobile Ads (AdMob) SDK 24.9.0 (play-services-ads) and Google User Messaging Platform (UMP) SDK 3.2.0, integrated through the open-source godot-admob plugin. It is configured to request Google test (demonstration) ads only; it does not request live production advertisements. Two ad features are implemented in this build:</p>
+    <ul>
+      <li><strong>Interstitial ad after qualifying battles.</strong> After every third completed battle in an app session, a full-screen ad may be shown once the result of a lost battle is on screen. If that third battle is a victory, the opportunity waits for the next defeat. At least four minutes pass between these ads, none is shown during combat, and if no ad is ready the game continues without one.</li>
+      <li><strong>Optional rewarded “supply crate”.</strong> From the pause menu, a player may choose to watch an ad, at most once per battle, to receive one random in-game reward: an amount of Reinforcement Points (RP) or one recruitable unit. Every possible reward and its chance are shown before the player decides. The reward is given only when Google’s SDK reports that the ad was watched. Rewards have no monetary value and cannot be bought.</li>
+    </ul>
+    <p>There are no banner ads, no ads when the app opens and no in-app purchases.</p>
+    <p>Although test ads are used, the Google advertising and consent SDKs are present in that build. Google’s Mobile Ads SDK may automatically collect and share information, including an IP address (which can be used to infer approximate location), device or other identifiers such as the advertising ID and app set ID where available, app interactions (such as app launches, taps and ad views) and diagnostic information (such as performance and crash-related metrics). Google describes use of this information for advertising, analytics or measurement, and fraud prevention or security. Actual processing depends on the SDK, device and consent state. Google states that this data is encrypted in transit.</p>
+    <p>For the SDKs, the advertising-enabled Android build declares these permissions: internet and network-state access, the advertising ID permission (AD_ID), Android ad-services permissions (advertising ID, attribution and topics), wake lock and foreground service. None of them is a permission the game asks you to grant at run time, and the game does not request access to your location, camera, microphone, contacts, photos or files.</p>
+    <p>For more information about Google’s processing, see the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">how Google uses information from apps that use its services</a> and the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google Mobile Ads SDK data disclosure guidance</a>.</p>
+    <p>Troodos Forge does not receive a copy of your locally saved game data through the AdMob integration. Advertising-related data is processed by Google and, where applicable, advertising partners under their own privacy practices and the choices available to you.</p>
+
+    <h2>5. Consent and advertising choices</h2>
+    <p>In the advertising-enabled build, the game asks Google’s UMP SDK for the consent status at every launch. Where a consent form is required for your device or region, it is shown before any ad is requested. Ads are requested only when the consent status allows it; otherwise the game requests no ads and plays as normal. Where consent applies, you can reopen the consent form and change your choices through Menu → About &amp; Privacy → Ad privacy.</p>
+    <p>Consent choices may affect whether ads are available or how advertising data is processed. You can play without watching rewarded ads. Withdrawing consent does not affect processing that was lawful before withdrawal. You may also be able to reset or delete your advertising ID, or limit ad personalisation, through your device settings.</p>
+    <p>Whether a consent form appears depends on the SDK’s determination, your location and other circumstances.</p>
+
+    <h2>6. Support emails and correspondence</h2>
+    <p>If you email Troodos Forge, we receive the information you choose to send, such as your email address, display name, message, attachments and technical details. We use it to respond to support requests, investigate issues and handle privacy inquiries. Emailing us is optional and is not required to play.</p>
+    <p>Depending on the request, our legal basis for processing correspondence is our legitimate interest in providing support and maintaining the game, or compliance with a legal obligation. Correspondence is handled through our email provider, Google, and may involve processing outside Cyprus or the European Economic Area subject to applicable safeguards.</p>
+
+    <h2>7. Third-party services</h2>
+    <ul>
+      <li><strong>Google AdMob and User Messaging Platform</strong> (advertising-enabled Android build only): advertising and consent, as described in sections 4 and 5.</li>
+      <li><strong>Google Play</strong>: distributes and updates the Android app under Google’s own terms and privacy policy. Google Play may show Troodos Forge aggregated statistics such as install counts and crash rates.</li>
+      <li><strong>Google (Gmail)</strong>: handles support and privacy email (section 6).</li>
+      <li><strong>GitHub Pages</strong>: hosts this website. GitHub may process technical information about visitors, such as IP addresses, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub General Privacy Statement</a>. The game itself does not contact this website unless you choose to open this policy from the game, which opens it in your browser.</li>
+    </ul>
+    <p>The game has no analytics, crash-reporting or account service of its own.</p>
+
+    <h2>8. Data sharing, security and international processing</h2>
+    <p>Local game data is not transmitted to Troodos Forge. Google and potentially its advertising partners process advertising and consent-related data as described above. Support messages are processed by our email provider and may be disclosed when legally required.</p>
+    <p>We take reasonable measures to protect information under our control, but no method of transmission or storage is completely secure. Advertising and email services may process information internationally under their applicable policies and safeguards.</p>
+
+    <h2>9. Retention and deletion</h2>
+    <p>Local game data generally remains on your device until you remove it. Clearing the app’s storage in Android settings, or uninstalling the app, permanently erases it. Troodos Forge cannot remotely retrieve or delete locally stored data.</p>
+    <p>We keep support correspondence only as long as reasonably necessary to address requests, maintain necessary records or comply with legal obligations, and review it for deletion when no longer needed. You may request deletion of correspondence by emailing us.</p>
+    <p>Google controls retention and deletion of information processed through its advertising and consent services under its applicable policies. We cannot directly erase Google’s records on your behalf, but we can help identify the relevant privacy controls and request channels.</p>
+
+    <h2>10. Your privacy rights</h2>
+    <p>Where applicable under EU and other data-protection laws, you may request access, correction, erasure or restriction of personal data we control, object to certain processing, and request data portability where the law provides it. You may also withdraw consent where processing is based on consent. Contact <a href="mailto:troodosforge@gmail.com">troodosforge@gmail.com</a> to make a request. We may need to verify your request and will respond in accordance with applicable law.</p>
+    <p>You may lodge a complaint with a data-protection authority. In Cyprus, the relevant authority is the <a href="https://www.dataprotection.gov.cy/" rel="noopener noreferrer">Office of the Commissioner for Personal Data Protection</a>.</p>
+
+    <h2>11. Intended audience</h2>
+    <p>Hold the Line is not designed for children under 13, and Troodos Forge does not knowingly seek to collect personal information directly from children under 13. Age-related advertising and consent requirements may vary by country. If you believe a child has sent personal information directly to us, please contact us so we can review the matter.</p>
+
+    <h2>12. Updates to this policy</h2>
+    <p>We may update this policy as the game, its advertising features or legal requirements change. The updated version will be published at this address with a revised date. The advertising features and data practices of a distributed version may differ from those of an earlier ad-free version; section 2 states which versions this text describes.</p>
+  </main>
+  <footer><div class="wrap">© 2026 Troodos Forge · <a href="/">Home</a> · <a href="/hold-the-line/">Hold the Line</a> · <a href="mailto:troodosforge@gmail.com">Contact</a></div></footer>
+</body>
+</html>
